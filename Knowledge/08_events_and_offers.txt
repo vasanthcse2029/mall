@@ -1,0 +1,21 @@
+MRV MALL - EVENTS AND OFFERS
+
+This file contains sample event information for testing the Mall AI Assistant.
+
+Sample event:
+Name: Weekend Music Evening
+Location: Central Atrium, Ground Floor
+Day: Saturday
+Time: 5:00 PM to 6:00 PM
+Entry: Free, subject to capacity and event rules.
+
+Sample promotion:
+Name: Seasonal Shopping Promotion
+Location: Participating stores across Ground Floor and First Floor
+Offer period: Dates to be announced
+Details: Discounts vary by store and product.
+
+Important:
+Events, promotions, prices and dates change frequently. The AI assistant must not claim that an offer is currently active unless the information has a verified current date and source. Direct visitors to the relevant store or customer service desk for confirmation.
+
+These are fictional examples, not real offers.

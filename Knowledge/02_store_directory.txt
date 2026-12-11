@@ -1,0 +1,29 @@
+MRV MALL - STORE DIRECTORY
+
+GROUND FLOOR (G)
+- Style Street: clothing and fashion, Shop G-01
+- Trend Footwear: shoes and sandals, Shop G-02
+- Beauty Corner: cosmetics and skincare, Shop G-03
+- Fresh Basket: supermarket and groceries, Shop G-04
+- Time Zone Watches: watches and accessories, Shop G-05
+
+FIRST FLOOR (L1)
+- Tech World: mobile phones and accessories, Shop 101
+- Digital Hub: computers and electronics, Shop 102
+- Book Haven: books and stationery, Shop 103
+- Toy Planet: toys and games, Shop 104
+- Home Needs: home and kitchen products, Shop 105
+
+SECOND FLOOR (L2)
+- Spice Garden: South Indian restaurant, Shop 201
+- Pizza Square: pizza and Italian food, Shop 202
+- Noodle House: Asian food, Shop 203
+- Sweet Treats: desserts and ice cream, Shop 204
+- Quick Bites: snacks and beverages, Food Court Stall FC-01
+
+THIRD FLOOR (L3)
+- vetri cinemas: multiplex cinema
+- Game Zone: indoor arcade and games
+- Little Explorers: children's activity area
+
+To find a store, ask for its name, category, floor or shop number. Store availability and locations in this file are fictional sample data.

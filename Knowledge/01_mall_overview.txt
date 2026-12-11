@@ -1,0 +1,20 @@
+MRV MALL - GENERAL INFORMATION
+
+MRV Mall is a fictional shopping and entertainment mall created as sample data for an AI assistant project.
+
+Mall name: MRV Mall
+Address: 100 feet road,near theni anantham, Madurai, Tamil Nadu, India
+Opening hours: Monday to Sunday, 10:00 AM to 10:00 PM
+Customer service desk: Ground Floor, near the main entrance
+Information desk phone: 0452-400-1000
+Email: help@grandmall.example
+
+Grand Mall has four public levels:
+Ground Floor (G): fashion, beauty, supermarket and customer service.
+First Floor (L1): electronics, books, toys and lifestyle stores.
+Second Floor (L2): food court, restaurants and family dining.
+Third Floor (L3): cinema, gaming zone and entertainment.
+
+The mall provides elevators, escalators, restrooms, drinking water points, wheelchair access, parking and customer assistance.
+
+This is fictional sample information. Replace it with verified details before using the assistant in a real mall.
